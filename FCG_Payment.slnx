@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FCG_Payment.Functions/FCG_Payment.Functions.csproj" />
+  <Project Path="FCG_Payment/FCG_Payment.csproj" />
+</Solution>
